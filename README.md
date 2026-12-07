@@ -136,7 +136,8 @@ conn.close()
 ~~~
 
 ## Output
-<img width="1310" height="612" alt="image" src="https://github.com/user-attachments/assets/716a096a-fd02-4e1f-a9b4-13cdd0fa977e" />
+<img width="1551" height="537" alt="image" src="https://github.com/user-attachments/assets/7ba168c2-1b1d-4419-b630-81db385735d7" />
+
 
 
 
